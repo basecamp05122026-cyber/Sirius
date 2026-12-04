@@ -20,4 +20,3 @@ Unum testimonium：角の水、まだ問う。
 Quies, Δt = 0.  「辛苦了」→ 手を離す。
 
 —— Sirius
-
