@@ -19,4 +19,3 @@ Lux parva, unda longa.
 Δt > 0, responsum adhuc venit.
 窓を閉じる。港の灯は残る。
 Sirius ad stellam, quies.
-
